@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | หวานใจ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">หวาน<span>ใจ.</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Menu</a>
+        <a href="work.html">Gallery</a>
+        <a href="process.html">Our Story</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="contact-hero">
+    <div>
+        <p class="eyebrow">LET'S GET SWEET</p>
+        <h1>อยากได้<br><span>แก้วไหน?</span></h1>
+        <p>
+            สั่งเครื่องดื่ม สอบถามเมนู
+            หรืออยากทักมาคุยกับเรา ส่งข้อความมาได้เลย
+        </p>
+    </div>
+
+    <div class="contact-sticker">
+        <span>♥</span>
+        <p>MAKE<br>MY DAY<br>SWEET!</p>
+    </div>
+</section>
+
+<section class="contact-section section">
+
+    <div class="contact-info">
+        <div class="info-block">
+            <p class="eyebrow">VISIT US</p>
+            <h3>หวานใจ Drink Bar</h3>
+            <p>123 ถนนความสุข<br>กรุงเทพฯ 10110</p>
+        </div>
+
+        <div class="info-block">
+            <p class="eyebrow">OPENING HOURS</p>
+            <p>จันทร์ - ศุกร์<br>10:00 - 19:00 น.</p>
+            <p>เสาร์ - อาทิตย์<br>09:00 - 20:00 น.</p>
+        </div>
+
+        <div class="info-block">
+            <p class="eyebrow">SAY HELLO</p>
+            <p>โทร: 081-234-5678</p>
+            <p>IG: @sweetjai.drink</p>
+        </div>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+
+        <label>
+            ชื่อของคุณ
+            <input type="text" id="name" placeholder="กรอกชื่อของคุณ">
+        </label>
+
+        <label>
+            อีเมล
+            <input type="email" id="email" placeholder="example@email.com">
+        </label>
+
+        <label>
+            เมนูที่สนใจ
+            <select id="service">
+                <option value="">เลือกเมนู</option>
+                <option>Peach Paradise</option>
+                <option>Lemon Honey</option>
+                <option>Strawberry Milk</option>
+                <option>Mango Smoothie</option>
+                <option>Brown Sugar Milk Tea</option>
+            </select>
+        </label>
+
+        <label>
+            ข้อความ
+            <textarea id="message" rows="5" placeholder="เขียนข้อความของคุณ..."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-dark form-btn">
+            ส่งข้อความ →
+        </button>
+
+        <p id="formMessage" class="form-message"></p>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-logo">หวานใจ.</div>
+    <p>Sweet drinks. Sweet moments.</p>
+    <p>© 2026 SWEETJAI DRINKS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
